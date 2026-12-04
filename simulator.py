@@ -1,5 +1,4 @@
-from CheckMate.validator import validate_number
-
+from validator import validate_number
 
 SUPPORTED_ERROR_TYPES = (
     "Single-Digit Substitution",

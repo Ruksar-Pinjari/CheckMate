@@ -1,14 +1,13 @@
 import unittest
 
-from CheckMate.reporter import build_simulation_report, format_text_report
-from CheckMate.simulator import (
+from reporter import build_simulation_report, format_text_report
+from simulator import (
     generate_adjacent_transpositions,
     generate_single_digit_substitutions,
     generate_twin_errors,
     simulate_typing_errors,
 )
-
-from CheckMate.validator import (
+from validator import (
     SCHEME_EAN_13,
     SCHEME_LUHN,
     SCHEME_UPC_A,

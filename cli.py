@@ -1,9 +1,9 @@
 import argparse
 import sys
 
-from CheckMate.reporter import build_simulation_report, format_text_report
-from CheckMate.simulator import SUPPORTED_ERROR_TYPES, simulate_typing_errors
-from CheckMate.validator import (
+from reporter import build_simulation_report, format_text_report
+from simulator import SUPPORTED_ERROR_TYPES, simulate_typing_errors
+from validator import (
     calculate_check_digit,
     resolve_scheme,
     validate_number,
