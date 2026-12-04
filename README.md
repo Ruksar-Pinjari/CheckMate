@@ -1,0 +1,2 @@
+# CheckMate
+A barcode validator 
